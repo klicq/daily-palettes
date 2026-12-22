@@ -1,0 +1,33 @@
+name: Daily palettes
+
+on:
+  schedule:
+    - cron: '17 4,12 * * *' # 09:47 and 17:47 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-palettes
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'klicq/daily-palettes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: Asia/Kolkata
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Generate and publish today's palettes
+        run: |
+          git config user.name klicq
+          git config user.email 102643478+klicq@users.noreply.github.com
+          python3 generate.py
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            git push origin HEAD:main
+          fi
