@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" font-family="monospace" font-size="21" text-anchor="middle">
+  <title>Tonal palette for 2026-12-22</title>
+  <rect x="0" width="180" height="144" fill="#361240"/><text x="90" y="117" fill="#FFF">#361240</text>
+  <rect x="180" width="180" height="144" fill="#771D91"/><text x="270" y="117" fill="#FFF">#771D91</text>
+  <rect x="360" width="180" height="144" fill="#BB23E6"/><text x="450" y="117" fill="#FFF">#BB23E6</text>
+  <rect x="540" width="180" height="144" fill="#C98ADB"/><text x="630" y="117" fill="#000">#C98ADB</text>
+  <rect x="720" width="180" height="144" fill="#EEC9F8"/><text x="810" y="117" fill="#000">#EEC9F8</text>
+</svg>
