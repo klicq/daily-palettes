@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" font-family="monospace" font-size="21" text-anchor="middle">
-  <title>Triadic palette for 2026-12-23</title>
-  <rect x="0" width="180" height="144" fill="#480A3F"/><text x="90" y="117" fill="#FFF">#480A3F</text>
-  <rect x="180" width="180" height="144" fill="#849717"/><text x="270" y="117" fill="#000">#849717</text>
-  <rect x="360" width="180" height="144" fill="#22CBE7"/><text x="450" y="117" fill="#000">#22CBE7</text>
-  <rect x="540" width="180" height="144" fill="#DCED78"/><text x="630" y="117" fill="#000">#DCED78</text>
-  <rect x="720" width="180" height="144" fill="#F7CAF1"/><text x="810" y="117" fill="#000">#F7CAF1</text>
+  <title>Triadic palette for 2026-12-24</title>
+  <rect x="0" width="180" height="144" fill="#0A1A48"/><text x="90" y="117" fill="#FFF">#0A1A48</text>
+  <rect x="180" width="180" height="144" fill="#931A39"/><text x="270" y="117" fill="#FFF">#931A39</text>
+  <rect x="360" width="180" height="144" fill="#66C346"/><text x="450" y="117" fill="#000">#66C346</text>
+  <rect x="540" width="180" height="144" fill="#E67F99"/><text x="630" y="117" fill="#000">#E67F99</text>
+  <rect x="720" width="180" height="144" fill="#D1D9EF"/><text x="810" y="117" fill="#000">#D1D9EF</text>
 </svg>
