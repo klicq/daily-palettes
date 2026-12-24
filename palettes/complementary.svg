@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" font-family="monospace" font-size="21" text-anchor="middle">
-  <title>Complementary palette for 2026-12-24</title>
-  <rect x="0" width="180" height="144" fill="#1D440E"/><text x="90" y="117" fill="#FFF">#1D440E</text>
-  <rect x="180" width="180" height="144" fill="#3E8D20"/><text x="270" y="117" fill="#000">#3E8D20</text>
-  <rect x="360" width="180" height="144" fill="#B025E4"/><text x="450" y="117" fill="#FFF">#B025E4</text>
-  <rect x="540" width="180" height="144" fill="#C589DC"/><text x="630" y="117" fill="#000">#C589DC</text>
-  <rect x="720" width="180" height="144" fill="#D9F2CF"/><text x="810" y="117" fill="#000">#D9F2CF</text>
+  <title>Complementary palette for 2026-12-25</title>
+  <rect x="0" width="180" height="144" fill="#240A47"/><text x="90" y="117" fill="#FFF">#240A47</text>
+  <rect x="180" width="180" height="144" fill="#4F2588"/><text x="270" y="117" fill="#FFF">#4F2588</text>
+  <rect x="360" width="180" height="144" fill="#8EC247"/><text x="450" y="117" fill="#000">#8EC247</text>
+  <rect x="540" width="180" height="144" fill="#BAE382"/><text x="630" y="117" fill="#000">#BAE382</text>
+  <rect x="720" width="180" height="144" fill="#DECDF4"/><text x="810" y="117" fill="#000">#DECDF4</text>
 </svg>
