@@ -1,0 +1,15 @@
+/* Complementary | 2026-12-26 */
+.theme-complementary {
+  color-scheme: light dark;
+  --swatch-1: #0F4224;
+  --swatch-2: #26884D;
+  --swatch-3: #C44591;
+  --swatch-4: #DF86BB;
+  --swatch-5: #CBF6DC;
+  --surface: light-dark(#CBF6DC, #0F4224);
+  --text: light-dark(#000000, #FFFFFF);
+  --accent: #C44591;
+  --on-accent: #000000;
+  background-color: var(--surface);
+  color: var(--text);
+}

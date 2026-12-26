@@ -1,0 +1,15 @@
+/* Triadic | 2026-12-26 */
+.theme-triadic {
+  color-scheme: light dark;
+  --swatch-1: #440D13;
+  --swatch-2: #318727;
+  --swatch-3: #273BE2;
+  --swatch-4: #94DA8B;
+  --swatch-5: #F2CFD3;
+  --surface: light-dark(#F2CFD3, #440D13);
+  --text: light-dark(#000000, #FFFFFF);
+  --accent: #273BE2;
+  --on-accent: #FFFFFF;
+  background-color: var(--surface);
+  color: var(--text);
+}
