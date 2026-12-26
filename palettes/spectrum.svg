@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" font-family="monospace" font-size="21" text-anchor="middle">
+  <title>Spectrum palette for 2026-12-26</title>
+  <rect x="0" width="180" height="144" fill="#330849"/><text x="90" y="117" fill="#FFFFFF">#330849</text>
+  <rect x="180" width="180" height="144" fill="#822C39"/><text x="270" y="117" fill="#FFFFFF">#822C39</text>
+  <rect x="360" width="180" height="144" fill="#C2C841"/><text x="450" y="117" fill="#000000">#C2C841</text>
+  <rect x="540" width="180" height="144" fill="#88DD9D"/><text x="630" y="117" fill="#000000">#88DD9D</text>
+  <rect x="720" width="180" height="144" fill="#CCE2F5"/><text x="810" y="117" fill="#000000">#CCE2F5</text>
+</svg>

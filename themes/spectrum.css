@@ -1,0 +1,15 @@
+/* Spectrum | 2026-12-26 */
+.theme-spectrum {
+  color-scheme: light dark;
+  --swatch-1: #330849;
+  --swatch-2: #822C39;
+  --swatch-3: #C2C841;
+  --swatch-4: #88DD9D;
+  --swatch-5: #CCE2F5;
+  --surface: light-dark(#CCE2F5, #330849);
+  --text: light-dark(#000000, #FFFFFF);
+  --accent: #C2C841;
+  --on-accent: #000000;
+  background-color: var(--surface);
+  color: var(--text);
+}
