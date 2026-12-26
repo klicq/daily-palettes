@@ -1,0 +1,15 @@
+/* Split-complementary | 2026-12-26 */
+.theme-split-complementary {
+  color-scheme: light dark;
+  --swatch-1: #40480A;
+  --swatch-2: #2B4C83;
+  --swatch-3: #B3C247;
+  --swatch-4: #BC8ADB;
+  --swatch-5: #ECF0D1;
+  --surface: light-dark(#ECF0D1, #40480A);
+  --text: light-dark(#000000, #FFFFFF);
+  --accent: #B3C247;
+  --on-accent: #000000;
+  background-color: var(--surface);
+  color: var(--text);
+}
