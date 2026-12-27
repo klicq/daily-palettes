@@ -1,15 +1,15 @@
-/* Tonal | 2026-12-26 */
+/* Tonal | 2026-12-27 */
 .theme-tonal {
   color-scheme: light dark;
-  --swatch-1: #0A4846;
-  --swatch-2: #189591;
-  --swatch-3: #30D9D3;
-  --swatch-4: #76EFEB;
-  --swatch-5: #C9F8F6;
-  --surface: light-dark(#C9F8F6, #0A4846);
+  --swatch-1: #131F3E;
+  --swatch-2: #2A4383;
+  --swatch-3: #3C64CD;
+  --swatch-4: #8AA1DB;
+  --swatch-5: #CAD6F7;
+  --surface: light-dark(#CAD6F7, #131F3E);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #30D9D3;
-  --on-accent: #000000;
+  --accent: #3C64CD;
+  --on-accent: #FFFFFF;
   background-color: var(--surface);
   color: var(--text);
 }
