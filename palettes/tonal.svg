@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" font-family="monospace" font-size="21" text-anchor="middle">
-  <title>Tonal palette for 2026-12-27</title>
-  <rect x="0" width="180" height="144" fill="#131F3E"/><text x="90" y="117" fill="#FFFFFF">#131F3E</text>
-  <rect x="180" width="180" height="144" fill="#2A4383"/><text x="270" y="117" fill="#FFFFFF">#2A4383</text>
-  <rect x="360" width="180" height="144" fill="#3C64CD"/><text x="450" y="117" fill="#FFFFFF">#3C64CD</text>
-  <rect x="540" width="180" height="144" fill="#8AA1DB"/><text x="630" y="117" fill="#000000">#8AA1DB</text>
-  <rect x="720" width="180" height="144" fill="#CAD6F7"/><text x="810" y="117" fill="#000000">#CAD6F7</text>
+  <title>Tonal palette for 2026-12-28</title>
+  <rect x="0" width="180" height="144" fill="#200C45"/><text x="90" y="117" fill="#FFFFFF">#200C45</text>
+  <rect x="180" width="180" height="144" fill="#46208E"/><text x="270" y="117" fill="#FFFFFF">#46208E</text>
+  <rect x="360" width="180" height="144" fill="#7349C0"/><text x="450" y="117" fill="#FFFFFF">#7349C0</text>
+  <rect x="540" width="180" height="144" fill="#A179EC"/><text x="630" y="117" fill="#000000">#A179EC</text>
+  <rect x="720" width="180" height="144" fill="#D9C9F8"/><text x="810" y="117" fill="#000000">#D9C9F8</text>
 </svg>
