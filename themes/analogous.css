@@ -1,14 +1,14 @@
-/* Analogous | 2026-12-27 */
+/* Analogous | 2026-12-28 */
 .theme-analogous {
   color-scheme: light dark;
-  --swatch-1: #490844;
-  --swatch-2: #8A244E;
-  --swatch-3: #C94C40;
-  --swatch-4: #D8B98D;
-  --swatch-5: #EDF0D1;
-  --surface: light-dark(#EDF0D1, #490844);
+  --swatch-1: #470E0B;
+  --swatch-2: #965D18;
+  --swatch-3: #D0D931;
+  --swatch-4: #AEE283;
+  --swatch-5: #D0F1D1;
+  --surface: light-dark(#D0F1D1, #470E0B);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #C94C40;
+  --accent: #D0D931;
   --on-accent: #000000;
   background-color: var(--surface);
   color: var(--text);
