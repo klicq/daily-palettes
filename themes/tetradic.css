@@ -1,0 +1,15 @@
+/* Tetradic | 2026-12-29 */
+.theme-tetradic {
+  color-scheme: light dark;
+  --swatch-1: #420F1C;
+  --swatch-2: #876F26;
+  --swatch-3: #2BDEB2;
+  --swatch-4: #7694EF;
+  --swatch-5: #F8C8D4;
+  --surface: light-dark(#F8C8D4, #420F1C);
+  --text: light-dark(#000000, #FFFFFF);
+  --accent: #2BDEB2;
+  --on-accent: #000000;
+  background-color: var(--surface);
+  color: var(--text);
+}
