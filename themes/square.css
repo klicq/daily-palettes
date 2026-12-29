@@ -1,14 +1,14 @@
-/* Square | 2026-12-28 */
+/* Square | 2026-12-29 */
 .theme-square {
   color-scheme: light dark;
-  --swatch-1: #102842;
-  --swatch-2: #971695;
-  --swatch-3: #CF863A;
-  --swatch-4: #78ED7A;
-  --swatch-5: #CCE0F5;
-  --surface: light-dark(#CCE0F5, #102842);
+  --swatch-1: #3D1433;
+  --swatch-2: #947419;
+  --swatch-3: #29E055;
+  --swatch-4: #889EDD;
+  --swatch-5: #F4CDEA;
+  --surface: light-dark(#F4CDEA, #3D1433);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #CF863A;
+  --accent: #29E055;
   --on-accent: #000000;
   background-color: var(--surface);
   color: var(--text);
