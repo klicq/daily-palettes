@@ -1,15 +1,15 @@
-/* Split-complementary | 2026-12-29 */
+/* Split-complementary | 2026-12-30 */
 .theme-split-complementary {
   color-scheme: light dark;
-  --swatch-1: #1E4011;
-  --swatch-2: #32109D;
-  --swatch-3: #5ED633;
-  --swatch-4: #DC89C8;
-  --swatch-5: #D7F4CC;
-  --surface: light-dark(#D7F4CC, #1E4011);
+  --swatch-1: #17123F;
+  --swatch-2: #93621A;
+  --swatch-3: #493BCE;
+  --swatch-4: #AAE283;
+  --swatch-5: #D2CEF3;
+  --surface: light-dark(#D2CEF3, #17123F);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #5ED633;
-  --on-accent: #000000;
+  --accent: #493BCE;
+  --on-accent: #FFFFFF;
   background-color: var(--surface);
   color: var(--text);
 }
