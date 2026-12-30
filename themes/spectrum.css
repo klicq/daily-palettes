@@ -1,14 +1,14 @@
-/* Spectrum | 2026-12-30 */
+/* Spectrum | 2026-12-31 */
 .theme-spectrum {
   color-scheme: light dark;
-  --swatch-1: #124034;
-  --swatch-2: #2D3281;
-  --swatch-3: #CF3ABA;
-  --swatch-4: #D9A68C;
-  --swatch-5: #DFEFD2;
-  --surface: light-dark(#DFEFD2, #124034);
+  --swatch-1: #480932;
+  --swatch-2: #825B2C;
+  --swatch-3: #66C346;
+  --swatch-4: #7DE8E2;
+  --swatch-5: #D5D1F0;
+  --surface: light-dark(#D5D1F0, #480932);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #CF3ABA;
+  --accent: #66C346;
   --on-accent: #000000;
   background-color: var(--surface);
   color: var(--text);
