@@ -1,15 +1,15 @@
-/* Tetradic | 2026-12-29 */
+/* Tetradic | 2026-12-30 */
 .theme-tetradic {
   color-scheme: light dark;
-  --swatch-1: #420F1C;
-  --swatch-2: #876F26;
-  --swatch-3: #2BDEB2;
-  --swatch-4: #7694EF;
-  --swatch-5: #F8C8D4;
-  --surface: light-dark(#F8C8D4, #420F1C);
+  --swatch-1: #0C4645;
+  --swatch-2: #2A2B84;
+  --swatch-3: #DE2B2E;
+  --swatch-4: #E2E183;
+  --swatch-5: #CEF3F2;
+  --surface: light-dark(#CEF3F2, #0C4645);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #2BDEB2;
-  --on-accent: #000000;
+  --accent: #DE2B2E;
+  --on-accent: #FFFFFF;
   background-color: var(--surface);
   color: var(--text);
 }
