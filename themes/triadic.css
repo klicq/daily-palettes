@@ -1,14 +1,14 @@
-/* Triadic | 2026-12-30 */
+/* Triadic | 2026-12-31 */
 .theme-triadic {
   color-scheme: light dark;
-  --swatch-1: #170C46;
-  --swatch-2: #883826;
-  --swatch-3: #30D950;
-  --swatch-4: #E09685;
-  --swatch-5: #D4CCF4;
-  --surface: light-dark(#D4CCF4, #170C46);
+  --swatch-1: #260F42;
+  --swatch-2: #875226;
+  --swatch-3: #47C27F;
+  --swatch-4: #ECAD79;
+  --swatch-5: #DEC9F8;
+  --surface: light-dark(#DEC9F8, #260F42);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #30D950;
+  --accent: #47C27F;
   --on-accent: #000000;
   background-color: var(--surface);
   color: var(--text);
