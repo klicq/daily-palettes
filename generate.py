@@ -4,7 +4,6 @@ from colorsys import hls_to_rgb
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from random import Random
-from subprocess import run
 
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -99,17 +98,9 @@ def write_theme(day, style):
     return changed
 
 
-def publish(day):
-    for style in daily_styles(day):
-        paths = write_theme(day, style)
-        if not paths:
-            continue
-        accent = palette(day, style)[2]
-        message = f"Refresh {style.lower()} theme and swatches with {accent} accent"
-        run(["git", "add", "--", *paths], check=True)
-        run(["git", "commit", "-m", message, "-m", f"Generated for {day} by Daily palettes.",
-             "--", *paths], check=True)
+def generate(day):
+    return [path.as_posix() for style in daily_styles(day) for path in write_theme(day, style)]
 
 
 if __name__ == "__main__":
-    publish(datetime.now(IST).date())
+    generate(datetime.now(IST).date())
