@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" font-family="monospace" font-size="21" text-anchor="middle">
-  <title>Square palette for 2026-12-30</title>
-  <rect x="0" width="180" height="144" fill="#0B4623"/><text x="90" y="117" fill="#FFFFFF">#0B4623</text>
-  <rect x="180" width="180" height="144" fill="#293285"/><text x="270" y="117" fill="#FFFFFF">#293285</text>
-  <rect x="360" width="180" height="144" fill="#D93097"/><text x="450" y="117" fill="#000000">#D93097</text>
-  <rect x="540" width="180" height="144" fill="#D8D08D"/><text x="630" y="117" fill="#000000">#D8D08D</text>
-  <rect x="720" width="180" height="144" fill="#CCF5DC"/><text x="810" y="117" fill="#000000">#CCF5DC</text>
+  <title>Square palette for 2027-01-01</title>
+  <rect x="0" width="180" height="144" fill="#133E3B"/><text x="90" y="117" fill="#FFFFFF">#133E3B</text>
+  <rect x="180" width="180" height="144" fill="#4B129C"/><text x="270" y="117" fill="#FFFFFF">#4B129C</text>
+  <rect x="360" width="180" height="144" fill="#E52434"/><text x="450" y="117" fill="#000000">#E52434</text>
+  <rect x="540" width="180" height="144" fill="#B9DC89"/><text x="630" y="117" fill="#000000">#B9DC89</text>
+  <rect x="720" width="180" height="144" fill="#C9F8F4"/><text x="810" y="117" fill="#000000">#C9F8F4</text>
 </svg>
