@@ -1,14 +1,14 @@
-/* Complementary | 2026-12-31 */
+/* Complementary | 2027-01-01 */
 .theme-complementary {
   color-scheme: light dark;
-  --swatch-1: #15430F;
-  --swatch-2: #279518;
-  --swatch-3: #CD25E4;
-  --swatch-4: #E176EF;
-  --swatch-5: #D1F5CC;
-  --surface: light-dark(#D1F5CC, #15430F);
+  --swatch-1: #49080A;
+  --swatch-2: #8D2023;
+  --swatch-3: #3DCCC8;
+  --swatch-4: #80E5E3;
+  --swatch-5: #F3CECF;
+  --surface: light-dark(#F3CECF, #49080A);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #CD25E4;
+  --accent: #3DCCC8;
   --on-accent: #000000;
   background-color: var(--surface);
   color: var(--text);
