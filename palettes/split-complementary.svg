@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" font-family="monospace" font-size="21" text-anchor="middle">
-  <title>Split-complementary palette for 2026-12-30</title>
-  <rect x="0" width="180" height="144" fill="#17123F"/><text x="90" y="117" fill="#FFFFFF">#17123F</text>
-  <rect x="180" width="180" height="144" fill="#93621A"/><text x="270" y="117" fill="#FFFFFF">#93621A</text>
-  <rect x="360" width="180" height="144" fill="#493BCE"/><text x="450" y="117" fill="#FFFFFF">#493BCE</text>
-  <rect x="540" width="180" height="144" fill="#AAE283"/><text x="630" y="117" fill="#000000">#AAE283</text>
-  <rect x="720" width="180" height="144" fill="#D2CEF3"/><text x="810" y="117" fill="#000000">#D2CEF3</text>
+  <title>Split-complementary palette for 2027-01-01</title>
+  <rect x="0" width="180" height="144" fill="#0C0948"/><text x="90" y="117" fill="#FFFFFF">#0C0948</text>
+  <rect x="180" width="180" height="144" fill="#815A2C"/><text x="270" y="117" fill="#FFFFFF">#815A2C</text>
+  <rect x="360" width="180" height="144" fill="#4640C9"/><text x="450" y="117" fill="#FFFFFF">#4640C9</text>
+  <rect x="540" width="180" height="144" fill="#AFE085"/><text x="630" y="117" fill="#000000">#AFE085</text>
+  <rect x="720" width="180" height="144" fill="#CECDF4"/><text x="810" y="117" fill="#000000">#CECDF4</text>
 </svg>

@@ -1,14 +1,14 @@
-/* Split-complementary | 2026-12-30 */
+/* Split-complementary | 2027-01-01 */
 .theme-split-complementary {
   color-scheme: light dark;
-  --swatch-1: #17123F;
-  --swatch-2: #93621A;
-  --swatch-3: #493BCE;
-  --swatch-4: #AAE283;
-  --swatch-5: #D2CEF3;
-  --surface: light-dark(#D2CEF3, #17123F);
+  --swatch-1: #0C0948;
+  --swatch-2: #815A2C;
+  --swatch-3: #4640C9;
+  --swatch-4: #AFE085;
+  --swatch-5: #CECDF4;
+  --surface: light-dark(#CECDF4, #0C0948);
   --text: light-dark(#000000, #FFFFFF);
-  --accent: #493BCE;
+  --accent: #4640C9;
   --on-accent: #FFFFFF;
   background-color: var(--surface);
   color: var(--text);
