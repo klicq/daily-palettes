@@ -34,7 +34,6 @@ def git(*args):
 def publish(day, preview=True):
     chosen = selection(day)
     print(day, "selected:", ", ".join(chosen), flush=True)
-    marker = f"Rotation-Date: {day}"
     if not preview:
         if (os.getenv("GITHUB_REPOSITORY") != "klicq/" + PROJECT
                 or os.getenv("GITHUB_REF") != "refs/heads/main"
@@ -42,7 +41,9 @@ def publish(day, preview=True):
             raise RuntimeError("Publication is restricted to the original main workflow")
         if day < START or PROJECT not in chosen:
             return
-        if git("log", "-1", "--fixed-strings", "--grep=" + marker, "--format=%H"):
+        # Keep same-day retries idempotent without adding metadata to the message.
+        latest = git("log", "-1", "--format=%ct", "--", *OUTPUTS)
+        if latest and datetime.fromtimestamp(int(latest), IST).date() == day:
             print("Today's edition was already published.")
             return
     if git("status", "--porcelain"):
@@ -77,10 +78,8 @@ def publish(day, preview=True):
         raise RuntimeError("Unexpected changes outside the output list")
     if datetime.now(IST).date() != day:
         raise RuntimeError("Calendar date changed during generation")
-    git("config", "user.name", "github-actions[bot]")
-    git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-    git("commit", "--author=klicq <102643478+klicq@users.noreply.github.com>",
-        "-m", subject, "-m", "Generated and tested by GitHub Actions.", "-m", marker)
+    git("-c", "user.name=klicq", "-c", "user.email=102643478+klicq@users.noreply.github.com",
+        "commit", "-m", subject)
     git("push", "origin", "HEAD:main")
 
 
