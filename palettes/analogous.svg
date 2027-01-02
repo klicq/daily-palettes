@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" font-family="monospace" font-size="21" text-anchor="middle">
-  <title>Analogous palette for 2027-01-01</title>
-  <rect x="0" width="180" height="144" fill="#0A4730"/><text x="90" y="117" fill="#FFFFFF">#0A4730</text>
-  <rect x="180" width="180" height="144" fill="#277C87"/><text x="270" y="117" fill="#FFFFFF">#277C87</text>
-  <rect x="360" width="180" height="144" fill="#246EE6"/><text x="450" y="117" fill="#FFFFFF">#246EE6</text>
-  <rect x="540" width="180" height="144" fill="#968DD8"/><text x="630" y="117" fill="#000000">#968DD8</text>
-  <rect x="720" width="180" height="144" fill="#E4CFF2"/><text x="810" y="117" fill="#000000">#E4CFF2</text>
+  <title>Analogous palette for 2027-01-02</title>
+  <rect x="0" width="180" height="144" fill="#15430F"/><text x="90" y="117" fill="#FFFFFF">#15430F</text>
+  <rect x="180" width="180" height="144" fill="#189647"/><text x="270" y="117" fill="#000000">#189647</text>
+  <rect x="360" width="180" height="144" fill="#3DCDBB"/><text x="450" y="117" fill="#000000">#3DCDBB</text>
+  <rect x="540" width="180" height="144" fill="#76C1EF"/><text x="630" y="117" fill="#000000">#76C1EF</text>
+  <rect x="720" width="180" height="144" fill="#C8CEF9"/><text x="810" y="117" fill="#000000">#C8CEF9</text>
 </svg>
